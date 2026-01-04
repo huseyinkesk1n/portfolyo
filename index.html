@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hüseyin Keskin | Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="login-overlay">
+        <div class="login-box">
+            <div class="logo-box">
+                <span class="ad">HÜSEYİN</span><span class="soyad">KESKİN</span>
+            </div>
+            <h3>Erken Erişim!</h3>
+            <p>Devam etmek için lütfen giriş yapın.</p>
+            &nbsp;
+			&nbsp;
+            <input type="text" id="username" placeholder="Kullanıcı Adı">
+            <input type="password" id="password" placeholder="Şifre" onkeypress="if(event.key === 'Enter') checkLogin()">
+            <button onclick="checkLogin()" class="btn-login">Giriş Yap</button>
+            <p id="error-msg">Hatalı giriş bilgileri!</p>
+        </div>
+    </div>
+
+    <div id="main-content" style="display: none;">
+        <header>
+            <a href="#anasayfa" class="logo"><span class="ad">HÜSEYİN</span><span class="soyad">KESKİN</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#anasayfa">Giriş</a></li>
+                    <li><a href="#hakkimda">Hakkımda</a></li>
+                    <li><a href="#hizmetler">Hizmetler</a></li>
+                    <li><a href="#portfolyo">Portfolyo</a></li>
+                    <li><a href="#iletisim">Benimle Çalış!</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="anasayfa">
+            <h2>HÜSEYİN KESKİN</h2>
+            <p>Profesyonel Video Editörü</p>
+            <p>Yaratıcı vizyonunuzu ve içeriklerinizi istediğiniz hale dönüştürelim!</p>
+            <div class="buton-grubu">
+                <a href="#portfolyo" class="btn btn-outline">Portfolyoyu İncele</a>
+                <a href="#iletisim" class="btn btn-outline">Benimle Çalış!</a>
+            </div>
+        </section>
+
+        <section id="hakkimda">
+            <div class="hakkimda-konteynir">
+                <h2>Hakkımda</h2>
+                <p class="hakkimda-metin">
+                    Ben Hüseyin Keskin, 2006 yılında doğdum. 
+					Küçük yaşlardan itibaren teknolojiye olan ilgim ve yaratıcılığım, beni video kurgu ve editörlük alanına yöneltti. 
+					2020 yılında başladığım bu yolculukta, 2022-23 itibarıyla profesyonel seviyede video düzenleme hizmeti sunmaya başladım.
+				</p>
+				&nbsp;
+				<p class="hakkimda-metin">
+					Şu anda Manisa Celal Bayar Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum. 
+					Aynı zamanda arkadaşlarımla beraber kurduğumuz EditorCrew ajansı ile içerik üretimi, video prodüksiyon ve sosyal medya yönetimi alanlarında aktif olarak çalışıyorum. 
+				</p>	
+				&nbsp;
+                <table>
+                    <thead>
+                        <tr><th>Uzmanlık</th><th>Yazılım</th><th>Yetkinlik</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Video Kurgu</td><td>Premiere Pro</td><td><div class="yetenek-bar"><div class="yetenek-doluluk" style="width: 95%;"></div></div></td></tr>
+                        <tr><td>Motion Graphics</td><td>After Effects</td><td><div class="yetenek-bar"><div class="yetenek-doluluk" style="width: 80%;"></div></div></td></tr>
+                        <tr><td>Renk Düzenleme</td><td>DaVinci Resolve</td><td><div class="yetenek-bar"><div class="yetenek-doluluk" style="width: 85%;"></div></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="hizmetler">
+            <h2>Hizmetler</h2>
+            <div class="hizmet-grid">
+                <div class="hizmet-kart"><h3>YouTube Kurgu</h3><ul class="hizmet-liste"><li>Dinamik Altyazı & Overlay</li><li>Sondaj & Telifsiz Müzik</li></ul></div>
+                <div class="hizmet-kart"><h3>Reklam Filmi</h3><ul class="hizmet-liste"><li>Marka Hikayesi</li><li>Sinematik Ses Tasarımı</li></ul></div>
+                <div class="hizmet-kart"><h3>Sosyal Medya</h3><ul class="hizmet-liste"><li>Reels / TikTok</li><li>9:16 Format Optimizasyonu</li></ul></div>
+                <div class="hizmet-kart"><h3>Renk Düzenleme</h3><ul class="hizmet-liste"><li>Log/Raw İşleme</li><li>Sinematik Look Tasarımı</li></ul></div>
+                <div class="hizmet-kart"><h3>Etkinlik</h3><ul class="hizmet-liste"><li>Highlight Özetler</li><li>Ritmik Senkron</li></ul></div>
+                <div class="hizmet-kart"><h3>Post-Prodüksiyon</h3><ul class="hizmet-liste"><li>VFX & Yeşil Ekran</li><li>Ses Temizleme</li></ul></div>
+            </div>
+        </section>
+
+        <section id="portfolyo">
+            <h2>Portfolyo</h2>
+            <div class="proje-grid">
+                <a href="https://www.youtube.com/watch?v=PPP3MgRpQTE" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/PPP3MgRpQTE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC1v8FMpM1MUCyI2rYWlTiNUWNfxw" alt="Proje 1">
+                    <div class="proje-overlay">
+                        <div class="overlay-metin">
+                            <h3>Vlog Video</h3>
+                            <p>Vlog, kurgu çalışması</p>
+                            <div class="izle-btn">İZLE</div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=2A4r9HfeheY" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/2A4r9HfeheY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBj8uRnfvCqXfbrHXM9boB9GKVKwQ" alt="Proje 2">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Gameplay Video</h3><p>Oyun&kurgu çalışması</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/shorts/sa_bbqOlO_k" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/7Ac8KHrll1k/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAWC6gXPz1ohNUXSluveA8rFaIdYw" alt="Proje 3">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Sosyal Medya</h3><p>Dinamik Reels düzenleme.</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=xHMqg2y6qJY" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/xHMqg2y6qJY/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCUToyzukkau-gQovg-29YTucIGFA" alt="Proje 4">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Tanıtım Videosu</h3><p>E-spor takım tanıtımı</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=TKIE1GMfBXc" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/TKIE1GMfBXc/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAnn3ysHT02nmlRlr_CHJwrjEzU6Q" alt="Proje 5">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Vlog Editi</h3><p>YouTube içerik yönetimi.</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=wEbvh7LkTcs" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/wEbvh7LkTcs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD8_hqvp8J1QGqMRXEhgZ-6oi-K8A" alt="Proje 6">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Ses İçerikli Video</h3><p>Ses Düzenleme ve Podcast</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=DD36aNJXHFY" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/DD36aNJXHFY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBxDAyfGgD4k8Oa5F-hTHZpXN0PGw" alt="Proje 7">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Belgesel</h3><p>Hikayeli Videolar.</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+
+                <a href="https://www.youtube.com/shorts/PEr4QZT1g7c" target="_blank" class="proje-item">
+                    <img src="https://i.ytimg.com/vi/PXwzh0NbBeA/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDjKxELvDB_fOzn3_xmPvwSf5yGxA" alt="Proje 8">
+                    <div class="proje-overlay"><div class="overlay-metin"><h3>Shorts / TikTok</h3><p>Hızlı ve akıcı kurgu.</p><div class="izle-btn">İZLE</div></div></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2>Benimle Çalış!</h2>
+            <form>
+                <input type="text" placeholder="Adınız Soyadınız" required>
+                <input type="email" placeholder="E-posta Adresiniz" required>
+                <select name="hizmet" required>
+                    <option value="" disabled selected>Hangi hizmetle ilgileniyorsunuz?</option>
+                    <option value="youtube">YouTube Kurgu</option>
+                    <option value="reklam">Reklam Filmi</option>
+                    <option value="sosyal-medya">Sosyal Medya</option>
+                    <option value="diger">Diğer</option>
+                </select>
+                <textarea rows="10" placeholder="Projenizden bahsedin..." required></textarea>
+                <button type="submit" class="btn btn-outline">Mesaj Gönder</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Hüseyin Keskin. Tüm Hakları Saklıdır.</p>
+        </footer>
+    </div>
+
+    <script>
+        function checkLogin() {
+            const u = document.getElementById('username').value;
+            const p = document.getElementById('password').value;
+            if (u === "123" && p === "123") {
+                document.getElementById('login-overlay').style.display = 'none';
+                document.getElementById('main-content').style.display = 'block';
+            } else {
+                document.getElementById('error-msg').style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

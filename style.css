@@ -1,0 +1,94 @@
+/* --- GENEL AYARLAR --- */
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: radial-gradient(circle at top right, #161b22, #0a0a0a 75%); background-attachment: fixed; color: #eeeeee; line-height: 1.6; }
+
+/* --- GİRİŞ PANELİ --- */
+#login-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #050505; z-index: 10000; display: flex; justify-content: center; align-items: center; }
+.login-box { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); padding: 40px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1); width: 90%; max-width: 380px; text-align: center; }
+.login-box .logo-box { font-size: 1.8rem; font-weight: 900; margin-bottom: 25px; }
+.ad { margin-right: 8px; color: #fff; }
+.soyad { color: #ff3c00; }
+.login-box input { width: 100%; padding: 12px; margin-bottom: 15px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: white; border-radius: 8px; outline: none; }
+.btn-login { width: 100%; padding: 12px; background: #ff3c00; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+#error-msg { color: #ff3c00; font-size: 0.8rem; margin-top: 10px; display: none; }
+
+/* --- HEADER & NAV --- */
+header { background-color: rgba(10, 10, 10, 0.8); padding: 15px 5%; position: fixed; width: 100%; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.logo { font-size: 1.5rem; font-weight: 900; text-decoration: none; }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 30px; }
+nav ul li a { color: #bbb; text-decoration: none; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; transition: 0.3s; }
+nav ul li a:hover { color: #ff3c00; }
+
+/* --- SECTIONS --- */
+section { padding: 120px 10% 80px 10%; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+h2 { font-size: 2.5rem; margin-bottom: 50px; position: relative; }
+h2::after { content: ''; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); width: 50px; height: 4px; background: #ff3c00; }
+
+/* --- BUTONLAR --- */
+.buton-grubu { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 35px; }
+.btn { padding: 18px 45px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; transition: 0.4s; border: 2px solid #ff3c00; cursor: pointer; }
+.btn-outline { background: transparent; color: #ff3c00; }
+.btn-outline:hover { background: #ff3c00; color: white; box-shadow: 0 0 20px rgba(255, 60, 0, 0.4); }
+
+/* --- HAKKIMDA TABLO --- */
+table { width: 100%; margin-top: 40px; border-collapse: collapse; background: rgba(255, 255, 255, 0.02); border-radius: 12px; overflow: hidden; }
+th, td { padding: 18px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); text-align: left; }
+th { color: #ff3c00; text-transform: uppercase; }
+.yetenek-bar { background: #222; height: 10px; border-radius: 5px; width: 100%; }
+.yetenek-doluluk { background: #ff3c00; height: 100%; border-radius: 5px; }
+
+/* --- HİZMETLER --- */
+.hizmet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; width: 100%; }
+.hizmet-kart { background: rgba(255, 255, 255, 0.02); padding: 40px 30px; border-radius: 15px; border: 1px solid rgba(255, 255, 255, 0.08); text-align: left; transition: 0.4s; }
+.hizmet-kart:hover { border-color: #ff3c00; transform: translateY(-10px); }
+.hizmet-liste { list-style: none; font-size: 0.9rem; color: #ccc; margin-top: 10px; }
+.hizmet-liste li::before { content: '▹'; color: #ff3c00; margin-right: 10px; font-weight: bold; }
+
+/* --- PORTFOLYO GÖRSEL & HOVER SİSTEMİ --- */
+.proje-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; width: 100%; }
+.proje-item { 
+    position: relative; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    aspect-ratio: 16 / 9; 
+    text-decoration: none; 
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: block;
+}
+.proje-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s cubic-bezier(0.25, 1, 0.5, 1); }
+
+.proje-overlay { 
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%; 
+    background: rgba(0, 0, 0, 0.9); 
+    display: flex; justify-content: center; align-items: center; 
+    opacity: 0; transition: 0.4s ease; 
+}
+.proje-item:hover .proje-overlay { opacity: 1; }
+.proje-item:hover img { transform: scale(1.1); }
+
+.overlay-metin { color: white; padding: 25px; text-align: center; }
+.overlay-metin h3 { color: #ff3c00; margin-bottom: 10px; font-size: 1.3rem; }
+.overlay-metin p { font-size: 0.9rem; color: #bbb; margin-bottom: 20px; }
+
+.izle-btn { 
+    display: inline-block;
+    background: #ff3c00; 
+    color: #fff;
+    padding: 10px 25px; 
+    border-radius: 5px; 
+    font-weight: 900; 
+    font-size: 0.8rem; 
+    transition: 0.3s;
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 60, 0, 0.2);
+}
+.izle-btn:hover { background: #ff5522; transform: scale(1.05); }
+
+/* --- FORM & FOOTER --- */
+form { width: 100%; max-width: 500px; display: flex; flex-direction: column; }
+form input, form select, form textarea { padding: 15px; margin-bottom: 20px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); color: white; border-radius: 8px; outline: none; }
+footer { padding: 50px; text-align: center; color: #444; font-size: 0.8rem; }
+
+/* MOBİL AYARLAR */
+@media (max-width: 768px) { .hizmet-grid, .proje-grid { grid-template-columns: 1fr; } .buton-grubu {
